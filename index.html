@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FileGuard Sky — Fraud File Detection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Background sky decoration -->
+  <div class="sky-decor" aria-hidden="true">
+    <div class="sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="cloud cloud-4"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-icon">🛡️</span> FileGuard Sky
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="guide.html">Guide</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <span class="eyebrow">🎓 Beginner Cybersecurity Project</span>
+    <h1>Check files before they <span>storm</span> your system</h1>
+    <p class="subtitle">
+      FileGuard Sky scans a file's name, extension, and size for common fraud
+      tricks — the same first checks every security analyst learns to spot.
+    </p>
+    <div class="hero-actions">
+      <a href="#scan" class="btn btn-primary">🔍 Try the Scanner</a>
+      <a href="guide.html" class="btn btn-secondary">📖 Read the Guide</a>
+    </div>
+  </section>
+
+  <!-- Scan zone -->
+  <section class="scan-section" id="scan">
+    <div class="cloud-dropzone" id="dropzone">
+      <div class="cloud-icon">☁️</div>
+      <h3>Drop a file here to scan</h3>
+      <p>or <span class="browse-label">browse from your computer</span></p>
+      <input type="file" id="file-input" />
+      <p class="selected-file" id="selected-file"></p>
+
+      <div class="scan-progress" id="scan-progress">
+        <span class="spinner"></span> Scanning file for risk signals...
+      </div>
+
+      <div class="verdict-card" id="verdict-card"></div>
+    </div>
+  </section>
+
+
+  <!-- Features -->
+  <section class="features">
+    
+    <div class="section-heading reveal">
+      <h2>What this project checks</h2>
+      <p>Four beginner-friendly signals, all running instantly in your browser.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="icon">🧩</div>
+        <h3>Disguised extensions</h3>
+        <p>Catches tricks like <code>invoice.pdf.exe</code>, where a file pretends to be something safe.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="icon">⚠️</div>
+        <h3>Risky file types</h3>
+        <p>Flags executable formats like <code>.exe</code>, <code>.bat</code>, and <code>.vbs</code> that can run code.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="icon">📦</div>
+        <h3>Unusual file size</h3>
+        <p>Notices files that are much larger than expected for their type.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="icon">🐍</div>
+        <h3>Python backend demo</h3>
+        <p>A simple <code>scanner.py</code> script shows how the same logic works server-side.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="icon">☁️</div>
+        <h3>Sky-themed feedback</h3>
+        <p>Clear skies, cloudy caution, or storm warning — visual status anyone can read at a glance.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="icon">📖</div>
+        <h3>Learn-as-you-go guide</h3>
+        <p>The Guide page explains exactly how each check works, step by step.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how-it-works">
+    <div class="section-heading reveal">
+      <h2>How a scan works</h2>
+      <p>Three simple steps, just like a real (but much bigger) antivirus tool.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-number">1</div>
+        <h4>Upload a file</h4>
+        <p>Drag it into the cloud zone or browse from your device.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-number">2</div>
+        <h4>Run the checks</h4>
+        <p>JavaScript inspects the name, extension, and size instantly.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-number">3</div>
+        <h4>Get a verdict</h4>
+        <p>See a sky-themed result: safe, caution, or warning.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>FileGuard Sky · Beginner Cybersecurity Mini Project · Built with HTML, CSS, JS &amp; Python</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

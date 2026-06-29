@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — FileGuard Sky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="sky-decor" aria-hidden="true">
+    <div class="sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="cloud cloud-4"></div>
+  </div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-icon">🛡️</span> FileGuard Sky
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="guide.html">Guide</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <header class="page-header">
+    <h1>About this project</h1>
+    <p>What FileGuard Sky is, what it isn't, and how it was built.</p>
+  </header>
+
+  <main class="about-content">
+
+    <div class="about-card reveal">
+      <h2>🎯 Project goal</h2>
+      <p>
+        FileGuard Sky is a beginner-level cybersecurity mini project. It demonstrates the
+        first layer of thinking behind fraud and malware file detection: checking a file's
+        name, extension, and size for common warning signs before it's ever opened.
+      </p>
+      <p>
+        It was built to be presented, explained, and extended — a starting point for
+        learning, not a production security tool.
+      </p>
+    </div>
+
+    <div class="about-card reveal">
+      <h2>🛠️ Tech stack</h2>
+      <p>Everything here uses beginner-friendly tools on purpose, so the code stays easy to read and explain.</p>
+      <div class="tech-stack">
+        <span class="tech-pill">HTML5</span>
+        <span class="tech-pill">CSS3</span>
+        <span class="tech-pill">Vanilla JavaScript</span>
+        <span class="tech-pill">Python 3</span>
+      </div>
+    </div>
+
+    <div class="about-card reveal">
+      <h2>☁️ Why the sky theme?</h2>
+      <p>
+        Security tools usually rely on plain red/green alerts. This project reuses a metaphor
+        everyone already understands: clear skies mean it's safe to go ahead, clouds mean
+        proceed with a little caution, and a storm means stay back. The drifting clouds and
+        sun in the background are also a gentle reminder that this is a calm, beginner-friendly
+        learning project — not an intimidating security dashboard.
+      </p>
+    </div>
+
+    <div class="about-card reveal">
+      <h2>🧱 What's under the hood</h2>
+      <ul>
+        <li><strong>index.html</strong> — Home page with the live drag-and-drop scanner</li>
+        <li><strong>guide.html</strong> — Explains each detection check in plain language</li>
+        <li><strong>about.html</strong> — This page</li>
+        <li><strong>css/style.css</strong> — All styling, animations, and the sky theme</li>
+        <li><strong>js/main.js</strong> — Nav menu, scroll animations, and the scan logic</li>
+        <li><strong>backend/scanner.py</strong> — A command-line Python version of the same checks</li>
+      </ul>
+    </div>
+
+    <div class="disclaimer-box reveal">
+      <strong>⚠️ Educational use only:</strong> This tool only checks a file's name, extension,
+      and size — it does not scan file contents, signatures, or behavior like real antivirus
+      software does. Never use it as your only line of defense. Always keep trusted antivirus
+      software installed and updated.
+    </div>
+
+  </main>
+
+  <footer>
+    <p>FileGuard Sky · Beginner Cybersecurity Mini Project · Built with HTML, CSS, JS &amp; Python</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

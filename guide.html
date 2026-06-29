@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guide — FileGuard Sky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="sky-decor" aria-hidden="true">
+    <div class="sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="cloud cloud-4"></div>
+  </div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-icon">🛡️</span> FileGuard Sky
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="guide.html" class="active">Guide</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <header class="page-header">
+    <h1>How fraud file detection works</h1>
+    <p>A step-by-step look at the checks behind the scanner, written for beginners.</p>
+  </header>
+
+  <main class="guide-content">
+
+    <div class="guide-step-card reveal">
+      <span class="step-marker">01</span>
+      <div>
+        <h3>Look at the file extension</h3>
+        <p>
+          The extension is the part after the last dot, like <code>.pdf</code> or <code>.exe</code>.
+          It tells the operating system how to open the file. Some extensions, like <code>.exe</code>,
+          <code>.bat</code>, or <code>.vbs</code>, can run code directly on your computer — which makes
+          them a common choice for spreading malware.
+        </p>
+      </div>
+    </div>
+
+    <div class="guide-step-card reveal">
+      <span class="step-marker">02</span>
+      <div>
+        <h3>Watch for double extensions</h3>
+        <p>
+          A classic fraud trick is naming a file something like <code>invoice.pdf.exe</code>.
+          At a glance it looks like a PDF, but the real, final extension is <code>.exe</code>.
+          Windows often hides the last extension by default, so this trick is more common
+          than people expect.
+        </p>
+      </div>
+    </div>
+
+    <div class="guide-step-card reveal">
+      <span class="step-marker">03</span>
+      <div>
+        <h3>Check the file size</h3>
+        <p>
+          A file that's far larger or smaller than normal for its type can be a red flag.
+          For example, a one-page invoice that's suddenly 80 MB is unusual and worth a
+          second look before opening.
+        </p>
+      </div>
+    </div>
+
+    <div class="guide-step-card reveal">
+      <span class="step-marker">04</span>
+      <div>
+        <h3>Consider where the file came from</h3>
+        <p>
+          This project doesn't check this automatically, but it matters in real life:
+          a file from an unexpected email, an unfamiliar download link, or a pop-up ad
+          deserves more suspicion than one from a trusted source.
+        </p>
+      </div>
+    </div>
+
+    <div class="guide-step-card reveal">
+      <span class="step-marker">05</span>
+      <div>
+        <h3>Try the Python version</h3>
+        <p>
+          The same logic used on the Home page also exists in a beginner Python script,
+          <code>scanner.py</code>, included with this project. It reads a file's name and
+          size from the command line and prints the same kind of verdict — a good way to
+          see the same idea working outside the browser.
+        </p>
+      </div>
+    </div>
+
+    <table class="flag-table reveal">
+      <thead>
+        <tr>
+          <th>Signal</th>
+          <th>Example</th>
+          <th>Risk level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Double extension</td>
+          <td><code>photo.jpg.exe</code></td>
+          <td><span class="tag high">High</span></td>
+        </tr>
+        <tr>
+          <td>Executable extension</td>
+          <td><code>setup.exe</code>, <code>script.vbs</code></td>
+          <td><span class="tag high">High</span></td>
+        </tr>
+        <tr>
+          <td>Compressed/macro file</td>
+          <td><code>report.zip</code>, <code>budget.xlsm</code></td>
+          <td><span class="tag medium">Medium</span></td>
+        </tr>
+        <tr>
+          <td>Missing extension</td>
+          <td><code>download</code></td>
+          <td><span class="tag medium">Medium</span></td>
+        </tr>
+        <tr>
+          <td>Unusually large size</td>
+          <td>&gt; 25 MB for a document</td>
+          <td><span class="tag medium">Medium</span></td>
+        </tr>
+        <tr>
+          <td>Normal document type, normal size</td>
+          <td><code>resume.pdf</code></td>
+          <td><span class="tag low">Low</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+  </main>
+
+  <footer>
+    <p>FileGuard Sky · Beginner Cybersecurity Mini Project · Built with HTML, CSS, JS &amp; Python</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
